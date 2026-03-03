@@ -1,0 +1,25 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: #0f172a;
+  color: white;
+}
+
+.links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+.links a:hover {
+  color: #38bdf8;
+}
+
+.cv-btn {
+  background-color: #38bdf8;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: black !important;
+}
